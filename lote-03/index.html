@@ -51,7 +51,7 @@
 <body>
 <header><div class="wrap"><img src="assets/logo-salmao.png" alt="">
 <h1>Wayne, as peças da semana de <em>7 a 13 de dezembro</em></h1>
-<p>Aqui você vê tudo junto, com calma. Para aprovar, é no Trello, como você já faz: arraste o cartão para o dia ou deixe um comentário com o ajuste. Se puder, até domingo.</p></div></header>
+<p>Aqui você vê tudo junto, com calma. Se quiser mudar algo, escreva no campo embaixo da peça; se estiver tudo certo, é só me dizer no WhatsApp. Depois da sua aprovação, eu coloco as peças no Trello para a Lorrany postar. Se puder, até domingo.</p></div></header>
 <div class="wrap">
 
 <div class="bloco"><h3>No Instagram</h3>
@@ -108,7 +108,7 @@
 
 <div class="bloco"><h3>O que preciso de você</h3>
 <div class="pedidos"><ol>
-<li>Aprovar no Trello até domingo (6/12), arrastando cada cartão para o dia ou comentando o ajuste.</li>
+<li>Olhar as peças até domingo (6/12) e me dizer se aprova ou o que quer mudar.</li>
 <li>Escolher uma das três opções de script e gravar até terça (8/12).</li>
 <li>Me mandar o link de assinatura da comunidade, para as mensagens do grupo e as legendas.</li>
 <li>Se tiver, uma foto sua durante o Comitê, para o post de sábado.</li>
@@ -124,7 +124,7 @@ document.querySelectorAll("textarea[data-peca]").forEach(t => {
 document.getElementById("enviar").onclick = () => {
   const itens = [...document.querySelectorAll("textarea[data-peca]")].filter(t => t.value.trim());
   const aviso = document.getElementById("aviso"), copia = document.getElementById("copia");
-  if (!itens.length) { aviso.textContent = "Você ainda não escreveu nenhum comentário. Se estiver tudo certo, é só aprovar no Trello."; copia.style.display = "none"; return; }
+  if (!itens.length) { aviso.textContent = "Você ainda não escreveu nenhum comentário. Se estiver tudo certo, é só me dizer no WhatsApp que aprova."; copia.style.display = "none"; return; }
   const texto = "Comentários sobre as peças de 7 a 13/12:\n\n" + itens.map(t => "• " + t.dataset.peca + ": " + t.value.trim()).join("\n\n");
   copia.value = texto;
   const ok = () => { aviso.textContent = "Copiado! Agora abra a conversa com a Joyce no WhatsApp e cole."; copia.style.display = "none"; };
