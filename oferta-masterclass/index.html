@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Um convite para quem esteve na masterclass · Comunidade Líder Corajosa e LIRA 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --wine: #5C1A2A; --wine-deep: #3A0F1A; --wine-light: #7D2E42;
+    --cream: #FDF6F0; --cream-warm: #F5E6D8;
+    --gold: #C9A96E; --gold-dark: #A88B55;
+    --text-dark: #2A1215; --text-body: #4A2A30; --text-muted: #8A6A70;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Montserrat', sans-serif; color: var(--text-body); background: var(--cream); line-height: 1.7; font-size: 17px; }
+  h1, h2, h3, blockquote { font-family: 'Cormorant Garamond', serif; color: var(--text-dark); font-weight: 600; line-height: 1.2; }
+  a { color: inherit; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+
+  /* Faixa de rascunho: só para a Wayne revisar. Sai antes de mandar para as convidadas. */
+  .rascunho { background: #FFF4C2; border-bottom: 2px solid #E0C34A; color: #4A3B00; font-size: 14px; line-height: 1.6; }
+  .rascunho .wrap { padding: 18px 24px; }
+  .rascunho b { color: #2E2500; }
+  .rascunho ol { margin: 8px 0 0 20px; }
+  .falta { background: #FFE97A; color: #4A3B00; padding: 0 6px; border-radius: 4px; font-style: normal; white-space: nowrap; }
+
+  header { background: var(--wine-deep); color: var(--cream); }
+  header .wrap { display: grid; grid-template-columns: 1fr 220px; gap: 28px; align-items: end; padding-top: 48px; }
+  header .marca { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); margin-bottom: 18px; }
+  header h1 { color: var(--cream); font-size: 44px; margin-bottom: 18px; }
+  header p { color: #EAD9CC; padding-bottom: 48px; }
+  header img { width: 100%; display: block; border-radius: 120px 120px 0 0; }
+
+  section { padding: 56px 0; }
+  section + section { border-top: 1px solid var(--cream-warm); }
+  .rotulo { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--gold-dark); font-weight: 600; margin-bottom: 10px; }
+  h2 { font-size: 34px; margin-bottom: 20px; }
+  p + p { margin-top: 14px; }
+
+  .itens { display: grid; gap: 20px; margin-top: 28px; }
+  .item { background: #fff; border: 1px solid var(--cream-warm); border-left: 4px solid var(--wine); border-radius: 6px; padding: 26px 26px 24px; }
+  .item h3 { font-size: 26px; margin-bottom: 4px; }
+  .item .quando { font-size: 14px; color: var(--wine-light); font-weight: 600; margin-bottom: 12px; }
+  .item ul { margin: 12px 0 0 20px; }
+  .item li + li { margin-top: 6px; }
+
+  .virada { background: var(--wine); color: var(--cream); }
+  .virada blockquote { color: var(--cream); font-size: 34px; font-style: italic; font-weight: 500; }
+  .virada .grid { display: grid; grid-template-columns: 200px 1fr; gap: 32px; align-items: center; }
+  .virada img { width: 100%; display: block; border-radius: 6px; }
+  .virada p { color: #EAD9CC; margin-top: 18px; }
+
+  .depo { display: grid; gap: 18px; margin-top: 24px; }
+  .depo blockquote { font-size: 22px; font-weight: 500; font-style: italic; color: var(--text-dark); border-left: 3px solid var(--gold); padding-left: 18px; }
+  .depo cite { display: block; font-family: 'Montserrat', sans-serif; font-style: normal; font-size: 13px; color: var(--text-muted); margin-top: 8px; }
+
+  .oferta { background: #fff; border: 1px solid var(--gold); border-radius: 8px; padding: 32px; text-align: center; margin-top: 8px; }
+  .oferta .preco { font-family: 'Cormorant Garamond', serif; font-size: 48px; color: var(--wine); font-weight: 600; margin: 8px 0; }
+  .oferta .det { font-size: 15px; color: var(--text-muted); }
+  .botao { display: inline-block; margin-top: 24px; background: var(--wine); color: var(--cream); text-decoration: none; font-weight: 600; letter-spacing: .04em; padding: 16px 34px; border-radius: 40px; }
+  .botao:hover { background: var(--wine-light); }
+  .duvida { display: block; margin-top: 16px; font-size: 15px; color: var(--wine); }
+
+  footer { background: var(--wine-deep); color: #CDB8AC; font-size: 13px; text-align: center; padding: 28px 0; }
+
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    header .wrap { grid-template-columns: 1fr; }
+    header img { max-width: 220px; margin: 0 auto; }
+    header p { padding-bottom: 8px; }
+    header h1 { font-size: 36px; }
+    .virada .grid { grid-template-columns: 1fr; }
+    .virada img { max-width: 220px; }
+    h2 { font-size: 30px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="rascunho"><div class="wrap">
+  <b>Rascunho para você revisar, Wayne.</b> Esta é a página para quem vier à masterclass de 16/12 e ainda não é da comunidade. É o mesmo pacote da turma do treinamento, com o mesmo preço: o que você decidir para uma vale para a outra. O link entra no último slide da masterclass e na mensagem do dia seguinte. Faltam as mesmas 4 coisas, em amarelo.
+  <ol>
+    <li><b>O formato da comunidade no pacote.</b> A gente sugere: ela entra agora e fica na comunidade até o LIRA, e no LIRA você oferece que fique. Quem entra antes ganha mais meses.</li>
+    <li><b>O preço e o parcelamento.</b> Para comparar: o LIRA saiu a R$730 no lançamento, e a comunidade custa R$75 por mês, ou R$750 no anual.</li>
+    <li><b>O link do Pagar.me</b> (um para a masterclass e outro para a turma, assim a gente sabe quantas entraram por cada uma).</li>
+    <li><b>Até quando vale.</b> A gente sugere 23/12, uma semana depois da masterclass.</li>
+  </ol>
+  Confira também duas coisas: o primeiro parágrafo, que resume a masterclass, e o que o LIRA 2027 inclui (escrevemos como foi em 2026: o dia todo, com café da manhã, dois coffee breaks e almoço). O nome da empresa não aparece em lugar nenhum.
+</div></div>
+
+<header>
+  <div class="wrap">
+    <div>
+      <div class="marca">Comunidade Líder Corajosa · LIRA 2027</div>
+      <h1>Um convite para continuar a conversa</h1>
+      <p>Para quem esteve na masterclass A Lente da Mudança, de Wayne Valim</p>
+    </div>
+    <img src="fotos/wayne-vinho.webp" alt="Wayne Valim">
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <p>Na masterclass, a gente conversou sobre a lente com que olhamos para a mudança: os padrões que distorcem a nossa leitura da realidade e o que está, de fato, nas nossas mãos.</p>
+      <p>Só que a reflexão de uma noite passa rápido quando a rotina volta. Perceber, questionar, escolher e agir é algo que se aprende praticando, semana após semana, em situações reais.</p>
+      <p>Por isso preparei um convite para você continuar, junto com outras mulheres que vivem os mesmos desafios.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="rotulo">O convite</div>
+      <h2>Duas coisas que eu faço, num pacote só</h2>
+
+      <div class="itens">
+        <div class="item">
+          <h3>Comunidade Líder Corajosa</h3>
+          <div class="quando">A partir da sua entrada, <i class="falta">até quando: formato a definir</i></div>
+          <p>Um lugar para continuar praticando, com mulheres do mundo corporativo que querem crescer na carreira sem deixar de ser quem são.</p>
+          <ul>
+            <li><b>Comitê da Clareza, toda quinta, ao vivo comigo.</b> A gente olha para situações reais do trabalho e pensa juntas no próximo passo.</li>
+            <li>Aulas, o clube de leitura e o curso Project You.</li>
+            <li>Um grupo para trocar com quem entende o que você está vivendo.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <h3>LIRA 2027</h3>
+          <div class="quando">Sábado, 3 de abril de 2027, o dia todo · Espaço Escandinavo, São Paulo</div>
+          <p>Um dia inteiro presencial sobre comunicação e posicionamento, com palestras, vivências práticas e muita troca entre mulheres líderes. O dia inclui café da manhã, dois coffee breaks e almoço.</p>
+          <p>É também o dia do lançamento do livro da nossa comunidade, escrito por mulheres que fazem parte dela.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="virada">
+    <div class="wrap grid">
+      <img src="fotos/wayne-lira.webp" alt="Wayne Valim no LIRA">
+      <div>
+        <blockquote>Posicionamento não é dom. É habilidade, e pode ser desenvolvido.</blockquote>
+        <p>Um dia de evento mexe com a gente, mas o que muda a carreira é o que acontece antes e depois dele. Na comunidade, você chega ao LIRA já praticando, e sai dele com um grupo para continuar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="rotulo">Quem foi ao LIRA de 2026</div>
+      <div class="depo">
+        <blockquote>"Foi muito mais do que assistir palestras — foi um espaço de trocas reais e profundas. Saí me sentindo mais conectada comigo mesma e com outras mulheres que estão passando por desafios parecidos."<cite>Participante do LIRA 2026</cite></blockquote>
+        <blockquote>"Evento que renova nossas esperanças profissionais, pessoais e ainda por um mundo melhor. Momento de dedicação ao autoconhecimento, reflexão sobre a vida e conexão."<cite>Participante do LIRA 2026</cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="rotulo">Condição para quem esteve na masterclass</div>
+      <h2>Comunidade e LIRA 2027</h2>
+      <div class="oferta">
+        <div class="preco"><i class="falta">R$ a definir</i></div>
+        <div class="det"><i class="falta">à vista ou em até __× no cartão</i></div>
+        <div class="det">Válido até <i class="falta">23/12</i>, só para quem esteve na masterclass.</div>
+        <a class="botao" href="#" title="Falta o link do Pagar.me">Quero o pacote</a>
+        <a class="duvida" href="https://wa.me/5562992304492?text=Oi%2C%20Wayne!%20Estive%20na%20masterclass%20A%20Lente%20da%20Mudan%C3%A7a%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20o%20pacote%20da%20comunidade%20com%20o%20LIRA.">Tenho uma dúvida: falar com a Wayne no WhatsApp</a>
+      </div>
+      <p style="margin-top:28px">O convite está feito. Será um prazer continuar essa conversa com você.</p>
+      <p><b>Wayne Valim</b></p>
+    </div>
+  </section>
+</main>
+
+<footer>Wayne Valim · Mentora de liderança · Comunidade Líder Corajosa · waynevalim.com.br</footer>
+
+</body>
+</html>
