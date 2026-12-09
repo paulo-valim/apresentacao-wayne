@@ -178,5 +178,47 @@
 
 <footer>Wayne Valim · Mentora de liderança · Comunidade Líder Corajosa · waynevalim.com.br</footer>
 
+<!--caixa-wayne-->
+<div id="cw" data-pagina="Convite para a turma">
+<button type="button" id="cw-abre">✎ Quer mudar algo nesta página?</button>
+<div id="cw-painel" hidden>
+<p class="cw-t">O que você quer mudar nesta página?</p>
+<textarea id="cw-txt" rows="5" placeholder="Escreva do seu jeito. Fica guardado neste celular, pode voltar depois."></textarea>
+<button type="button" id="cw-copia">Copiar meu comentário</button>
+<p id="cw-aviso"></p><textarea id="cw-manual" readonly rows="4" hidden></textarea>
+<button type="button" id="cw-fecha">Fechar</button>
+</div></div>
+<style>
+#cw{position:fixed;right:16px;bottom:16px;z-index:2147483000;font:15px/1.5 Montserrat,system-ui,-apple-system,sans-serif;color:#23212b}
+#cw button{font:600 15px Montserrat,system-ui,sans-serif;border:0;border-radius:99px;cursor:pointer}
+#cw-abre{padding:14px 20px;background:#2d3270;color:#fff;box-shadow:0 6px 20px rgba(34,38,83,.3)}
+#cw-painel{width:min(380px,calc(100vw - 32px));padding:18px;background:#fbf8f6;border:1.5px solid #eadbd8;border-radius:20px;box-shadow:0 10px 30px rgba(34,38,83,.25)}
+#cw-painel[hidden]{display:none}
+.cw-t{margin:0 0 8px;font-weight:600;color:#222653}
+#cw textarea{width:100%;box-sizing:border-box;font:16px/1.5 Montserrat,system-ui,sans-serif;padding:12px;border:1.5px solid #eadbd8;border-radius:12px;background:#fff;color:#23212b;resize:vertical}
+#cw textarea:focus{outline:none;border-color:#a66d86}
+#cw-copia{display:block;width:100%;min-height:50px;margin-top:10px;background:#2d3270;color:#fff}
+#cw-fecha{display:block;margin:8px auto 0;padding:6px 12px;background:none;color:#5d5866;font-weight:500}
+#cw-aviso{margin:8px 0 0;color:#8f5a72;font-weight:600;min-height:0}
+#cw-aviso:empty{display:none}
+</style>
+<script>
+(()=>{const cw=document.getElementById("cw"),nome=cw.dataset.pagina,chave="cw:"+location.pathname;
+const abre=document.getElementById("cw-abre"),painel=document.getElementById("cw-painel"),txt=document.getElementById("cw-txt"),
+aviso=document.getElementById("cw-aviso"),manual=document.getElementById("cw-manual");
+txt.value=localStorage.getItem(chave)||"";if(txt.value)abre.textContent="✎ Seu comentário nesta página";
+abre.onclick=()=>{painel.hidden=false;abre.hidden=true;txt.focus();};
+document.getElementById("cw-fecha").onclick=()=>{painel.hidden=true;abre.hidden=false;};
+txt.oninput=()=>{localStorage.setItem(chave,txt.value);};
+document.getElementById("cw-copia").onclick=()=>{
+ const t=txt.value.trim();manual.hidden=true;
+ if(!t){aviso.textContent="Você ainda não escreveu nada. Se estiver tudo certo, é só dizer ao Paulo no WhatsApp que aprova.";return;}
+ const texto="Comentário sobre a página "+nome+":\n\n"+t;
+ const ok=()=>{aviso.textContent="Copiado. Agora abra a conversa com o Paulo no WhatsApp e cole.";};
+ const man=()=>{manual.value=texto;manual.hidden=false;manual.focus();manual.select();aviso.textContent="Não consegui copiar sozinho: segure o dedo no texto abaixo, escolha Copiar e cole na conversa com o Paulo.";};
+ if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(texto).then(ok,man);}else{man();}
+};})();
+</script>
+<!--/caixa-wayne-->
 </body>
 </html>

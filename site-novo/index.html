@@ -44,7 +44,7 @@ footer{padding:30px 0 60px;color:var(--soft);font-size:14px}
 
 <section><div class="wrap">
 <h2>As 3 páginas</h2>
-<p class="lead">Toque para abrir cada uma como ela vai ficar. No celular dá para ver melhor.</p>
+<p class="lead">Toque para abrir cada uma como ela vai ficar. No celular dá para ver melhor. Em cada página tem um botão no canto, <b>Quer mudar algo nesta página?</b>, para você escrever o que quer mudar; o botão Copiar as respostas, no fim desta página, leva junto o que escrever lá.</p>
 <div class="cards"><a class="card" href="previa/" target="_blank" rel="noopener">
   <img src="thumbs/inicio.webp" alt="Topo da página Página inicial no celular" width="520" height="1013" loading="lazy">
   <span class="card-t">Página inicial</span><span class="card-d">Quem você é, a comunidade em destaque, o LIRA 2027 e como você trabalha com pessoas e empresas.</span><span class="card-a">Abrir a página →</span>
@@ -83,6 +83,8 @@ document.getElementById('copiar').addEventListener('click',()=>{
     let resp=r?r.value:''; if(o&&o.value.trim()) resp+=(resp?' · ':'')+o.value.trim();
     linhas.push(n+'. '+t+' '+(resp||'(sem resposta)'));
   });
+  const pags={'':'Página inicial','comunidade/':'Comunidade Líder Corajosa','masterclass/':'Inscrição da masterclass'};
+  Object.keys(pags).forEach(c=>{const v=(localStorage.getItem('cw:'+new URL('previa/'+c,location.href).pathname)||'').trim(); if(v) linhas.push('Comentário na página '+pags[c]+': '+v);});
   const texto=linhas.join('\n');
   navigator.clipboard.writeText(texto).then(()=>{document.getElementById('ok').textContent='Copiado. Agora é só colar no WhatsApp.';},
     ()=>{window.prompt('Copie o texto:',texto);});
