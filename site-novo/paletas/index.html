@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Cores do site · para você escolher</title>
+<!-- Paulo, 10/12/2026. Pedido da Wayne (comentário na prévia, 09/12): "já enjoei dessas cores", o rosa pode ficar
+     delicado demais e não passar autoconfiança e poder. Base: reunião de 24/11 (gostou do bordô do LIRA e, para a
+     comunidade, da mistura com laranja) e as paletas da apresentação v2 (vinho e coral). Ela escolhe aqui e copia. -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@300;400;500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 Montserrat,system-ui,sans-serif;color:#23212b;background:#f6f4f2}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{padding:48px 0 20px}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#8a8494;margin:0 0 10px}
+h1{font:300 clamp(32px,7vw,48px)/1.1 "Montserrat Alternates",sans-serif;margin:0 0 14px;color:#23212b}
+.lead{font-size:18px;color:#5d5866;max-width:52ch;margin:0}
+.opcao{margin:28px 0;padding:18px;background:#fff;border-radius:24px;border:1.5px solid #e6e1dd}
+.opcao.rec{border-color:#23212b}
+.topo{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:baseline;justify-content:space-between;margin:4px 6px 14px}
+.topo h2{font:400 24px "Montserrat Alternates",sans-serif;margin:0}
+.selo{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:99px;background:#23212b;color:#fff}
+.desc{margin:0 6px 14px;color:#5d5866;font-size:15.5px}
+.cores{display:flex;gap:6px;margin:0 6px 16px}.cores i{width:34px;height:34px;border-radius:50%;border:1px solid rgba(0,0,0,.08)}
+/* A amostra: topo da página inicial + o bloco da comunidade, com as cores da opção. */
+.amostra{border-radius:18px;overflow:hidden;border:1px solid rgba(0,0,0,.06)}
+.hero{display:grid;gap:0;background:linear-gradient(180deg,var(--papel),var(--fundo))}
+.hero-txt{padding:30px 24px 26px}
+.hero .k{font-size:11px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--destaque);margin:0 0 12px}
+.hero h3{font:300 clamp(28px,6vw,40px)/1.12 "Montserrat Alternates",sans-serif;margin:0;color:var(--principal)}
+.hero h3 span{display:block;color:var(--destaque);font-weight:400}
+.botoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.b1,.b2{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:99px;font:600 15px Montserrat,sans-serif}
+.b1{background:var(--botao);color:var(--botao-txt)}.b2{border:1.5px solid var(--principal);color:var(--principal)}
+.hero img{width:100%;height:260px;object-fit:cover;object-position:top;display:block}
+.faixa{padding:26px 24px;background:var(--principal);color:#fff}
+.faixa .k{font-size:11px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--claro);margin:0 0 8px}
+.faixa h4{font:400 24px "Montserrat Alternates",sans-serif;margin:0 0 8px}
+.faixa p{margin:0 0 16px;font-size:15px;opacity:.9}
+.faixa .b1{background:var(--botao);color:var(--botao-txt)}
+@media(min-width:760px){.hero{grid-template-columns:1.2fr .8fr}.hero img{height:100%;min-height:300px}}
+/* Escolha e comentário */
+.escolha{padding:16px 0 18px}
+.cartao{padding:20px;background:#fff;border:1.5px solid #e6e1dd;border-radius:20px}
+.cartao p{margin:0 0 10px;font-weight:600}
+.ops{display:grid;gap:8px;margin-bottom:10px}
+.op{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1.5px solid #e6e1dd;border-radius:12px;cursor:pointer;font-size:15.5px}
+.op:has(input:checked){border-color:#23212b;background:#f6f4f2}.op input{width:18px;height:18px;accent-color:#23212b}
+textarea{width:100%;font:16px/1.5 Montserrat,sans-serif;padding:12px;border:1.5px solid #e6e1dd;border-radius:12px;resize:vertical}
+button{display:block;width:100%;min-height:52px;margin-top:10px;font:600 16px Montserrat,sans-serif;color:#fff;background:#23212b;border:0;border-radius:99px;cursor:pointer}
+#aviso{margin:8px 0 0;text-align:center;font-weight:600;color:#7a1f3d;font-size:15px}#aviso:empty{display:none}
+footer{padding:10px 0 50px;color:#8a8494;font-size:14px}
+@media(min-width:760px){.ops{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<header><div class="wrap">
+<p class="kicker">Wayne Valim · site novo</p>
+<h1>As cores do site, para você escolher</h1>
+<p class="lead">Você comentou que enjoou destas cores e que o rosa pode ficar delicado demais. Fizemos três caminhos, a partir do que você já tinha gostado: o bordô do LIRA e a mistura com laranja. Em cada um, o topo da página inicial e o bloco da comunidade já pintados.</p>
+</div></header>
+
+<main class="wrap">
+
+<section class="opcao rec" style="--principal:#232850;--destaque:#7a1f3d;--botao:#7a1f3d;--botao-txt:#fff;--papel:#faf6f1;--fundo:#efe4dc;--claro:#e9b7a0">
+<div class="topo"><h2>1. Marinho e vinho</h2><span class="selo">A nossa sugestão</span></div>
+<p class="desc">Mantém o seu azul-marinho, que as pessoas já reconhecem, e troca o rosa pelo vinho, com um toque de cobre. Fica mais firme sem perder a delicadeza.</p>
+<div class="cores"><i style="background:#232850"></i><i style="background:#7a1f3d"></i><i style="background:#c8693a"></i><i style="background:#e9b7a0"></i><i style="background:#faf6f1"></i></div>
+<div class="amostra">
+<div class="hero"><div class="hero-txt"><p class="k">Mentora de carreira e de liderança feminina</p><h3>Competência abre portas. <span>Relacionamentos decidem quais delas permanecerão abertas.</span></h3><div class="botoes"><span class="b1">Conhecer a comunidade</span><span class="b2">Falar comigo</span></div></div><img src="../previa/img/oficial-20.webp" alt="Wayne Valim de pé, sorrindo"></div>
+<div class="faixa" style="--botao:#c8693a"><p class="k">Comunidade Líder Corajosa</p><h4>A liderança muitas vezes é solitária.</h4><p>Mulheres do mundo corporativo que se encontram toda semana, comigo por perto.</p><span class="b1">Ver os planos</span></div>
+</div>
+</section>
+
+<section class="opcao" style="--principal:#4a1530;--destaque:#9b2c4a;--botao:#b8862f;--botao-txt:#fff;--papel:#fbf6ef;--fundo:#f0e3d6;--claro:#e6c27a">
+<div class="topo"><h2>2. Bordô e dourado</h2></div>
+<p class="desc">Na linha do LIRA: bordô como cor principal e dourado nos botões. É a mais sofisticada e a que mais passa poder. O LIRA e o site ficariam parecidos.</p>
+<div class="cores"><i style="background:#4a1530"></i><i style="background:#9b2c4a"></i><i style="background:#b8862f"></i><i style="background:#e6c27a"></i><i style="background:#fbf6ef"></i></div>
+<div class="amostra">
+<div class="hero"><div class="hero-txt"><p class="k">Mentora de carreira e de liderança feminina</p><h3>Competência abre portas. <span>Relacionamentos decidem quais delas permanecerão abertas.</span></h3><div class="botoes"><span class="b1">Conhecer a comunidade</span><span class="b2">Falar comigo</span></div></div><img src="../previa/img/oficial-20.webp" alt="Wayne Valim de pé, sorrindo"></div>
+<div class="faixa"><p class="k">Comunidade Líder Corajosa</p><h4>A liderança muitas vezes é solitária.</h4><p>Mulheres do mundo corporativo que se encontram toda semana, comigo por perto.</p><span class="b1">Ver os planos</span></div>
+</div>
+</section>
+
+<section class="opcao" style="--principal:#16205a;--destaque:#d9472b;--botao:#e8562f;--botao-txt:#fff;--papel:#fff9f2;--fundo:#ffe9d9;--claro:#ffb98c">
+<div class="topo"><h2>3. Marinho e laranja</h2></div>
+<p class="desc">O azul-marinho com laranja, a mistura que você gostou para a comunidade. É a mais enérgica e a mais diferente de hoje.</p>
+<div class="cores"><i style="background:#16205a"></i><i style="background:#d9472b"></i><i style="background:#e8562f"></i><i style="background:#ffb98c"></i><i style="background:#fff9f2"></i></div>
+<div class="amostra">
+<div class="hero"><div class="hero-txt"><p class="k">Mentora de carreira e de liderança feminina</p><h3>Competência abre portas. <span>Relacionamentos decidem quais delas permanecerão abertas.</span></h3><div class="botoes"><span class="b1">Conhecer a comunidade</span><span class="b2">Falar comigo</span></div></div><img src="../previa/img/oficial-20.webp" alt="Wayne Valim de pé, sorrindo"></div>
+<div class="faixa"><p class="k">Comunidade Líder Corajosa</p><h4>A liderança muitas vezes é solitária.</h4><p>Mulheres do mundo corporativo que se encontram toda semana, comigo por perto.</p><span class="b1">Ver os planos</span></div>
+</div>
+</section>
+
+<section class="opcao" style="--principal:#2d3270;--destaque:#a66d86;--botao:#2d3270;--botao-txt:#fff;--papel:#fbf8f6;--fundo:#eadbd8;--claro:#eadbd8">
+<div class="topo"><h2>Para comparar: as cores de hoje</h2></div>
+<p class="desc">Marinho, rosé e salmão, como está na prévia.</p>
+<div class="cores"><i style="background:#2d3270"></i><i style="background:#a66d86"></i><i style="background:#df948d"></i><i style="background:#eadbd8"></i><i style="background:#fbf8f6"></i></div>
+<div class="amostra">
+<div class="hero"><div class="hero-txt"><p class="k">Mentora de carreira e de liderança feminina</p><h3>Competência abre portas. <span>Relacionamentos decidem quais delas permanecerão abertas.</span></h3><div class="botoes"><span class="b1">Conhecer a comunidade</span><span class="b2">Falar comigo</span></div></div><img src="../previa/img/oficial-20.webp" alt="Wayne Valim de pé, sorrindo"></div>
+<div class="faixa" style="--botao:#df948d;--botao-txt:#222653"><p class="k">Comunidade Líder Corajosa</p><h4>A liderança muitas vezes é solitária.</h4><p>Mulheres do mundo corporativo que se encontram toda semana, comigo por perto.</p><span class="b1">Ver os planos</span></div>
+</div>
+</section>
+
+<div class="escolha"><div class="cartao">
+<p>Qual caminho você prefere?</p>
+<div class="ops">
+<label class="op"><input type="radio" name="p" value="1. Marinho e vinho">1. Marinho e vinho</label>
+<label class="op"><input type="radio" name="p" value="2. Bordô e dourado">2. Bordô e dourado</label>
+<label class="op"><input type="radio" name="p" value="3. Marinho e laranja">3. Marinho e laranja</label>
+<label class="op"><input type="radio" name="p" value="Ficar com as cores de hoje">Ficar com as de hoje</label>
+</div>
+<textarea id="obs" rows="3" placeholder="Se quiser, escreva aqui: misturar duas, mudar um tom, o que achou."></textarea>
+<button type="button" id="copiar">Copiar a minha escolha</button>
+<p id="aviso"></p><textarea id="manual" readonly rows="3" hidden></textarea>
+</div></div>
+</main>
+<footer><div class="wrap">Sem pressa. Escolhida a cor, a gente aplica no site inteiro e você vê de novo antes de qualquer mudança. Página só para você, não aparece em buscas.</div></footer>
+<script>
+(()=>{const obs=document.getElementById("obs"),aviso=document.getElementById("aviso"),manual=document.getElementById("manual");
+obs.value=localStorage.getItem("cw:paletas")||"";obs.oninput=()=>localStorage.setItem("cw:paletas",obs.value);
+document.getElementById("copiar").onclick=()=>{
+ const r=document.querySelector('input[name="p"]:checked'),t=obs.value.trim();manual.hidden=true;
+ if(!r&&!t){aviso.textContent="Escolha um caminho ou escreva o que achou.";return;}
+ const texto="Cores do site: "+(r?r.value:"(sem escolha)")+(t?"\n"+t:"");
+ const ok=()=>{aviso.textContent="Copiado. Agora é só colar na conversa com o Paulo no WhatsApp.";};
+ const man=()=>{manual.value=texto;manual.hidden=false;manual.focus();manual.select();aviso.textContent="Segure o dedo no texto abaixo, escolha Copiar e cole na conversa com o Paulo.";};
+ if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(texto).then(ok,man);}else{man();}
+};})();
+</script>
+</body></html>
