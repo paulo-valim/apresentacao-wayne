@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Os e-mails do LIRA até 31/12 · para você aprovar</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #e9e9ef; color: #222; }
+  header, nav { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+  header { padding-top: 28px; }
+  header h1 { font-size: 22px; margin: 0 0 6px; }
+  header p { color: #555; font-size: 15px; margin: 0 0 8px; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px auto 8px; }
+  nav a { font-size: 13px; background: #fff; color: #2a2d6e; padding: 6px 10px; border-radius: 99px; text-decoration: none; }
+  section { max-width: 720px; margin: 26px auto; padding: 0 16px; }
+  .meta { font-size: 13px; color: #444; background: #fff; border-radius: 10px 10px 0 0; padding: 12px 16px; border-bottom: 1px solid #eee; }
+  .meta b { color: #111; }
+  .meta div { margin: 2px 0; }
+  .email { background: #fffdf9; color: #1d1c33; font-family: Montserrat, system-ui, sans-serif; font-size: 16px; line-height: 1.6; border-radius: 0 0 10px 10px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+  .email .topo img { display: block; width: 100%; height: auto; }
+  .email .corpo { padding: 8px 24px 26px; }
+  .email .corpo.sem-topo { padding-top: 26px; }
+  .email p { margin: 0 0 14px; }
+  .email ul { margin: 0 0 14px; padding-left: 20px; }
+  .email li { margin-bottom: 4px; }
+  .btn { display: inline-block; background: #454cae; color: #fff !important; text-decoration: none; font-weight: 600; font-size: 15px; padding: 12px 22px; border-radius: 8px; margin: 2px 0 18px; }
+  .rodape { border-top: 1px solid #e8e8f6; margin-top: 18px; padding-top: 14px; font-size: 11px; line-height: 16px; color: #55557a; }
+  .rodape p { margin: 0 0 4px; }
+  .rodape .nome { font-size: 14px; color: #1d1c33; font-weight: 600; margin-bottom: 8px; }
+  .rodape a { color: #55557a; }
+  .obs { font-size: 14px; color: #3d388d; background: #eef0ff; border-radius: 8px; padding: 8px 12px; margin-top: 10px; }
+  .cx { display: block; margin-top: 12px; }
+  .cx span { display: block; font-size: 14px; font-weight: 600; color: #2a2d6e; margin-bottom: 6px; }
+  .cx textarea, #manual { width: 100%; box-sizing: border-box; font: 16px/1.5 system-ui, sans-serif; padding: 10px 12px; border: 1.5px solid #d6d7ee; border-radius: 10px; background: #fff; resize: vertical; }
+  .fim { max-width: 720px; margin: 10px auto 60px; padding: 0 16px; }
+  .fim button { width: 100%; min-height: 54px; font: 600 16px system-ui, sans-serif; color: #fff; background: #454cae; border: 0; border-radius: 99px; cursor: pointer; }
+  #aviso { color: #3d388d; font-weight: 600; text-align: center; }
+  #manual { display: none; margin-top: 8px; }
+
+  /* 10/12: igual ao e-mail de verdade (a faixa dentro da coluna do texto) e cabeçalho de caixa de entrada */
+  header, nav, section, .fim { max-width: 640px !important; }
+  header h1 { font-size: 24px; color: #2a2d6e; }
+  section { margin: 34px auto !important; }
+  .meta { background: #fff; border-radius: 14px 14px 0 0; padding: 16px 24px 14px; border-bottom: 1px solid #ececf4; }
+  .meta div:nth-child(1) { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: #8a8aa0; margin-bottom: 6px; }
+  .meta div:nth-child(1) b { color: #454cae; font-weight: 700; }
+  .meta div:nth-child(2) { font-size: 17px; line-height: 1.35; color: #1d1c33; font-weight: 600; margin-bottom: 4px; }
+  .meta div:nth-child(2) b { display: none; }
+  .meta div:nth-child(3) { font-size: 13px; color: #6a6a80; }
+  .meta div:nth-child(3) b { font-weight: 600; color: #4a4a60; }
+  .email { border-radius: 0 0 14px 14px; box-shadow: 0 2px 10px rgba(30,30,70,.08); }
+  .email .topo { padding: 24px 24px 0; }
+  .email .topo img { border-radius: 6px; }
+  .email .corpo { padding: 8px 24px 26px; }
+  .email .corpo.sem-topo { padding-top: 28px; }
+  .cx { background: #fff; border-radius: 14px; padding: 14px 16px; margin-top: 14px !important; box-shadow: 0 1px 4px rgba(30,30,70,.06); }
+  .obs { margin-top: 14px; }
+  @media (max-width: 520px) {
+    .meta, .email .corpo { padding-left: 18px; padding-right: 18px; }
+    .email .topo { padding: 18px 18px 0; }
+    section, header, nav, .fim { padding-left: 12px; padding-right: 12px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Os e-mails do LIRA até 31/12</h1>
+  <p>São 5 e-mails curtos, saindo do seu e-mail (wayne@waynevalim.com.br), para as 50 mulheres que se inscreveram na masterclass. Quem comprar o ingresso deixa de receber os próximos.</p>
+  <p>Dois trazem material da aula (a gravação, o mapa mental e a pergunta que você fez no fim). Três lembram que o valor de R$850 vale até 31/12. Nada sai no Natal. As frases são as suas, tiradas da gravação da aula.</p>
+  <p>Leia com calma. Se quiser mudar alguma coisa, escreva na caixa embaixo do e-mail. No fim da página, toque em <b>Copiar meus comentários</b> e cole no WhatsApp do Paulo. Se estiver tudo bem, é só responder "aprovado".</p>
+</header>
+<nav>
+  <a href="#e1">1 · Convite</a><a href="#e2">2 · Gravação e mapa mental</a><a href="#e3">3 · A pergunta da aula</a><a href="#e4">4 · Última semana</a><a href="#e5">5 · Último dia</a>
+</nav>
+<section id="e1">
+  <div class="meta">
+    <div><b>1 · Convite</b></div>
+    <div><b>Assunto:</b> Obrigada por ontem, e um convite</div>
+    <div><b>Vai para:</b> as inscritas da masterclass que ainda não compraram · <b>Quando:</b> sexta, 18/12, às 9h</div>
+  </div>
+  <div class="email"><div class="topo"><img src="https://waynevalim.com.br/lira/email-faixa.jpg" alt="A turma do LIRA 2026"></div><div class="corpo">
+    <p>Olá!</p>
+<p>Obrigada por ter se inscrito na masterclass <strong>A Lente da Mudança</strong>. Se você não conseguiu entrar, a gravação chega por aqui nos próximos dias.</p>
+<p>Uma ideia para levar da nossa conversa: <strong>o problema não é ter esses padrões, porque somos humanas. É deixar que eles decidam por nós.</strong></p>
+<p>No fim da aula, eu contei do <strong>LIRA 2027</strong>, o nosso encontro presencial anual: <strong>sábado, 3 de abril</strong>, no Espaço Escandinavo, em São Paulo. Um dia inteirinho sobre carisma, presença executiva, linguagem corporal e comunicação, com o lançamento do primeiro volume do livro da comunidade, escrito por 18 mulheres e por mim. Em 2026, fomos 64 mulheres.</p>
+<p>Como eu disse na aula, <strong>o valor de R$850, em até 12 vezes sem juros, vale só até 31 de dezembro. Em janeiro, ele muda.</strong></p>
+<a class="btn" href="https://waynevalim.com.br/lira?origem=email-masterclass-1">Conhecer o LIRA 2027</a>
+<p>O convite está feito. O próximo passo é seu.<br><br>Com carinho,<br>Wayne Valim</p>
+    <div class="rodape"><p class="nome">Wayne Valim</p><p>Você recebe este e-mail porque se inscreveu na masterclass A Lente da Mudança, da Wayne Valim.</p><p><a href="#">Não quero mais receber</a></p></div>
+  </div></div>
+  <label class="cx"><span>Quer mudar algo no e-mail 1 (Convite)?</span><textarea data-n="1" data-nome="Convite" rows="3" placeholder="Escreva aqui. Fica guardado neste celular."></textarea></label>
+</section>
+
+<section id="e2">
+  <div class="meta">
+    <div><b>2 · Gravação e mapa mental</b></div>
+    <div><b>Assunto:</b> A gravação e o mapa mental da aula</div>
+    <div><b>Vai para:</b> as inscritas da masterclass que ainda não compraram · <b>Quando:</b> segunda, 21/12, às 9h</div>
+  </div>
+  <div class="email"><div class="topo"><div style="padding:46px 12px;text-align:center;border:2px dashed #df948d;border-radius:6px;color:#a66d86;font-size:15px">[aqui entra o mapa mental da aula, que a Joyce faz até 20/12]</div></div><div class="corpo">
+    <p>Olá!</p>
+<p>Como prometido, aqui está a gravação da masterclass <strong>A Lente da Mudança</strong>: [link do YouTube].</p>
+<p>E, logo acima, o mapa mental da aula, para você guardar. Os quatro instintos, para relembrar: a separação nos distancia, a negatividade nos limita, o medo nos paralisa e a culpa nos prende ao passado. E existe outro jeito: perceber, questionar e escolher agir diferente.</p>
+<p>Um abraço,<br>Wayne Valim</p>
+<p>P.S.: O LIRA 2027 fica a R$850, em até 12 vezes sem juros, só até 31 de dezembro. </p><a class="btn" href="https://waynevalim.com.br/lira?origem=email-masterclass-2">Conhecer o LIRA 2027</a>
+    <div class="rodape"><p class="nome">Wayne Valim</p><p>Você recebe este e-mail porque se inscreveu na masterclass A Lente da Mudança, da Wayne Valim.</p><p><a href="#">Não quero mais receber</a></p></div>
+  </div></div>
+  <p class="obs">Este sai quando você mandar o link do YouTube e a Joyce fizer o mapa mental.</p>
+  <label class="cx"><span>Quer mudar algo no e-mail 2 (Gravação e mapa mental)?</span><textarea data-n="2" data-nome="Gravação e mapa mental" rows="3" placeholder="Escreva aqui. Fica guardado neste celular."></textarea></label>
+</section>
+
+<section id="e3">
+  <div class="meta">
+    <div><b>3 · A pergunta da aula</b></div>
+    <div><b>Assunto:</b> Qual deles mais atrapalha você?</div>
+    <div><b>Vai para:</b> as inscritas da masterclass que ainda não compraram · <b>Quando:</b> quarta, 23/12, às 9h</div>
+  </div>
+  <div class="email"><div class="corpo sem-topo">
+    <p>Olá!</p>
+<p>No fim da masterclass, eu fiz uma pergunta e quero repetir aqui: dos quatro instintos, a separação, a negatividade, o medo e a culpa, <strong>qual deles mais atrapalha você? Qual está mais presente?</strong></p>
+<p>Se quiser, responda este e-mail com a sua resposta. Eu leio todas.</p>
+<p>Perceber é o primeiro passo. O segundo é escolher agir diferente, e isso a gente treina melhor junto. É para isso que existe o LIRA: um dia inteiro de comunicação, presença e posicionamento, com outras mulheres que vivem os mesmos desafios.</p>
+<a class="btn" href="https://waynevalim.com.br/lira?origem=email-masterclass-3">Conhecer o LIRA 2027</a>
+<p>Um abraço e um feliz Natal,<br>Wayne Valim</p>
+    <div class="rodape"><p class="nome">Wayne Valim</p><p>Você recebe este e-mail porque se inscreveu na masterclass A Lente da Mudança, da Wayne Valim.</p><p><a href="#">Não quero mais receber</a></p></div>
+  </div></div>
+  <p class="obs">Este pede uma resposta: quem responde ajuda os próximos e-mails a não caírem no spam.</p>
+  <label class="cx"><span>Quer mudar algo no e-mail 3 (A pergunta da aula)?</span><textarea data-n="3" data-nome="A pergunta da aula" rows="3" placeholder="Escreva aqui. Fica guardado neste celular."></textarea></label>
+</section>
+
+<section id="e4">
+  <div class="meta">
+    <div><b>4 · Última semana</b></div>
+    <div><b>Assunto:</b> Última semana com o LIRA a R$850</div>
+    <div><b>Vai para:</b> as inscritas da masterclass que ainda não compraram · <b>Quando:</b> segunda, 28/12, às 9h</div>
+  </div>
+  <div class="email"><div class="topo"><img src="https://waynevalim.com.br/lira/email-faixa.jpg" alt="A turma do LIRA 2026"></div><div class="corpo">
+    <p>Olá!</p>
+<p>Esta é a última semana com o <strong>LIRA 2027 a R$850</strong>, em até 12 vezes sem juros. Em 1º de janeiro, ele passa para <strong>R$890, em até 6 vezes</strong>.</p>
+<p>Se você nunca foi, é assim: a gente chega cedo, toma o café da manhã juntas e passa o dia inteiro no Espaço Escandinavo, em São Paulo, entre palestras, vivências e muita troca. Em 2027, vamos falar de carisma, de presença executiva, de linguagem corporal e de como transformar a nossa comunicação para alcançar os nossos objetivos. E, no fim do dia, lançamos o primeiro volume do livro da comunidade.</p>
+<p>Na página do LIRA você vê as fotos de 2025 e 2026, o vídeo do último encontro e o que dizem as mulheres que já estiveram lá.</p>
+<a class="btn" href="https://waynevalim.com.br/lira?origem=email-masterclass-4">Garantir o meu lugar</a>
+<p>Te espero no dia 3 de abril.<br><br>Com carinho,<br>Wayne Valim</p>
+    <div class="rodape"><p class="nome">Wayne Valim</p><p>Você recebe este e-mail porque se inscreveu na masterclass A Lente da Mudança, da Wayne Valim.</p><p><a href="#">Não quero mais receber</a></p></div>
+  </div></div>
+  <p class="obs">O R$890 em 6x de janeiro é o que propus para você e a Ceci. Se vocês mudarem o valor, eu troco aqui e no site.</p>
+  <label class="cx"><span>Quer mudar algo no e-mail 4 (Última semana)?</span><textarea data-n="4" data-nome="Última semana" rows="3" placeholder="Escreva aqui. Fica guardado neste celular."></textarea></label>
+</section>
+
+<section id="e5">
+  <div class="meta">
+    <div><b>5 · Último dia</b></div>
+    <div><b>Assunto:</b> Hoje é o último dia</div>
+    <div><b>Vai para:</b> as inscritas da masterclass que ainda não compraram · <b>Quando:</b> quinta, 31/12, às 10h</div>
+  </div>
+  <div class="email"><div class="corpo sem-topo">
+    <p>Olá!</p>
+<p>Só um lembrete: <strong>hoje é o último dia do LIRA 2027 a R$850</strong>, em até 12 vezes sem juros. À meia-noite, ele passa para <strong>R$890, em até 6 vezes</strong>.</p>
+<a class="btn" href="https://waynevalim.com.br/lira?origem=email-masterclass-5">Quero o meu ingresso</a>
+<p>Que 2027 seja o ano em que você ocupa o seu espaço. Te espero no dia 3 de abril.<br><br>Com carinho,<br>Wayne Valim</p>
+    <div class="rodape"><p class="nome">Wayne Valim</p><p>Você recebe este e-mail porque se inscreveu na masterclass A Lente da Mudança, da Wayne Valim.</p><p><a href="#">Não quero mais receber</a></p></div>
+  </div></div>
+  <p class="obs">Igual ao 4: o valor de janeiro muda se vocês decidirem outro.</p>
+  <label class="cx"><span>Quer mudar algo no e-mail 5 (Último dia)?</span><textarea data-n="5" data-nome="Último dia" rows="3" placeholder="Escreva aqui. Fica guardado neste celular."></textarea></label>
+</section>
+<div class="fim">
+  <button type="button" id="copia">Copiar meus comentários</button>
+  <p id="aviso"></p>
+  <textarea id="manual" rows="6" readonly></textarea>
+</div>
+<script>
+  const k = 'emails-lira-dez:';
+  const caixas = [...document.querySelectorAll('.cx textarea')];
+  caixas.forEach(t => {
+    try { t.value = localStorage.getItem(k + t.dataset.n) || ''; } catch (e) {}
+    t.addEventListener('input', () => { try { localStorage.setItem(k + t.dataset.n, t.value); } catch (e) {} });
+  });
+  document.getElementById('copia').addEventListener('click', async () => {
+    const partes = caixas.filter(t => t.value.trim()).map(t => `E-mail ${t.dataset.n} (${t.dataset.nome}): ${t.value.trim()}`);
+    const texto = 'E-mails do LIRA até 31/12\n\n' + (partes.length ? partes.join('\n\n') : 'Aprovado, pode enviar.');
+    const aviso = document.getElementById('aviso'), manual = document.getElementById('manual');
+    try { await navigator.clipboard.writeText(texto); aviso.textContent = 'Copiado! Agora é só colar no WhatsApp do Paulo.'; manual.style.display = 'none'; }
+    catch (e) { manual.value = texto; manual.style.display = 'block'; manual.select(); aviso.textContent = 'Toque e segure no texto abaixo, escolha Copiar e cole no WhatsApp do Paulo.'; }
+  });
+</script>
+</body>
+</html>
