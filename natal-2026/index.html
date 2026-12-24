@@ -1,0 +1,67 @@
+<!doctype html><html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<title>Mensagem de Natal · Wayne Valim</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#fbf8f6;color:#222653;max-width:1160px;padding:26px 4vw 68px;font:16px/1.48 Montserrat,system-ui,sans-serif}
+header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e6d9d4;padding-bottom:15px;margin-bottom:18px}
+h1,h2{margin:0;font:500 27px "Montserrat Alternates",system-ui}b{color:#bc756f}h2{font-size:20px;margin-bottom:14px}a{color:#363770;text-underline-offset:3px}
+main{display:grid;grid-template-columns:1fr 1fr 1.12fr;gap:2.6vw;margin-top:24px}
+video{display:block;width:100%;aspect-ratio:9/16;background:#17172c;object-fit:contain;border-radius:14px}
+section p{min-height:48px;font-size:15px}.srt{padding:10px;font-size:14px}
+.action,button{display:inline-block;font:600 15px/1.4 Montserrat,system-ui,sans-serif;cursor:pointer;border:0;background:#292d65;color:white;text-decoration:none;padding:12px 17px;border-radius:25px;margin:0 6px 9px 0}
+a:hover,button:hover{opacity:.84}article{padding:22px;background:#f3eae6;border-radius:15px;align-self:start}
+#caption{white-space:pre-wrap;font-size:15px;margin:16px 0}article a{display:block;width:fit-content;padding-top:6px}
+aside{margin-top:22px;color:#625165;font-size:14px}
+#resposta{margin-top:32px;padding:25px;background:#fff;border:1px solid #e8dddc;border-radius:15px}
+label{display:inline-flex;align-items:center;gap:8px;cursor:pointer;padding:9px 19px 9px 0}
+input{width:19px;height:19px;accent-color:#292d65}textarea{width:100%;margin:12px 0;border:1px solid #bcb3bd;border-radius:8px;padding:12px;font:inherit;color:inherit;resize:vertical}
+small{display:block;margin:6px 0}header a{font-size:14px}#msg{color:#70425a;font-weight:600}
+@media(max-width:940px){main{grid-template-columns:1fr 1fr}article{grid-column:1/-1}h1{font-size:22px}}
+@media(max-width:620px){main{display:block}section{margin-bottom:28px}h1{font-size:19px}body{padding:20px 5vw 40px}#resposta,article{padding:18px}section p{min-height:0}label{display:flex}video{max-width:350px;margin:auto}}
+</style></head><body>
+<header><h1>Wayne Valim <b>✦</b> Natal</h1><a href="#resposta">Responder ↓</a></header>
+Wayne, qual versão você prefere? Recomendamos o Reel pela forma como reúne as lembranças dos seus pais em pouco mais de um minuto. O relato mais longo também traz sua reflexão sobre a fé.
+<main><section><h2>1 · Reel · 1min08</h2>
+    <video src="assistir-Reel.mp4" controls playsinline preload="metadata" poster="Capa.jpg" aria-label="1 · Reel · 1min08"></video>
+    <p>A lembrança dos seus pais e a saudade que acompanha a alegria do Natal.</p><a class="action" download="Wayne-Natal-Reel.mp4" href="Reel.mp4">Baixar vídeo · 87 MB</a>
+    <a class="srt" download href="Reel.srt">SRT</a></section><section><h2>2 · Relato · 2min58</h2>
+    <video src="assistir-Relato.mp4" controls playsinline preload="metadata" poster="Capa.jpg" aria-label="2 · Relato · 2min58"></video>
+    <p>A preparação da ceia com a sua mãe e o acolhimento de quem vive o luto.</p><a class="action" download="Wayne-Natal-Relato.mp4" href="Relato.mp4">Baixar vídeo · 92 MB</a>
+    <a class="srt" download href="Relato.srt">SRT</a></section><article><h2>Legenda para o post</h2><div id="caption">Minha mãe era radiante no Natal. Até hoje me lembro da gargalhada dela, das crianças em cima dela querendo ganhar os presentes e daquele cheiro gostoso que vinha da mesa. Eu era o seu braço direito na preparação de tudo.
+
+Neste ano, foi a vez do meu pai. Ele se foi. E este Natal também vai ser particularmente difícil.
+
+Eu posso sentir falta, posso chorar. E posso construir novas memórias com os meus filhos, com as pessoas que eu amo. A felicidade também pode estar junto com a saudade.
+
+Eu te desejo um feliz Natal.
+
+Wayne Valim</div><button id="copiar">Copiar legenda</button><a href="Capa.jpg" download="Wayne-Natal-Capa.jpg">Baixar capa</a></article></main>
+<aside>Os vídeos para baixar estão em Full HD, com as legendas na imagem. Os arquivos SRT são opcionais. A foto que aparece antes de dar o play é a capa.</aside>
+<div id="resposta"><h2>Sua resposta</h2>
+<label><input name="opcao" type="radio" value="1">Aprovo o Reel</label>
+<label><input name="opcao" type="radio" value="2">Aprovo o relato</label>
+<label><input name="opcao" type="radio" value="3">Quero ajustes</label>
+<textarea id="nota" rows="3" placeholder="O que você quer mudar no vídeo, na capa ou na legenda?" aria-label="Comentário opcional"></textarea>
+<p>Copie a resposta e cole na conversa do WhatsApp. A página não envia nada automaticamente.</p>
+<button id="copiarResposta">Copiar minha resposta</button><div id="msg" role="status"></div>
+<textarea id="manual" hidden readonly aria-label="Texto para copiar"></textarea></div>
+<script>
+const $=id=>document.getElementById(id), videos=[...document.querySelectorAll('video')];
+videos.forEach(v=>v.onplay=()=>videos.forEach(o=>{if(o!==v)o.pause()}));
+async function copy(txt,button){
+  $('manual').hidden=true;
+  try{await navigator.clipboard.writeText(txt)}
+  catch(e){const area=$('manual');area.value=txt;area.hidden=false;area.focus();area.select();if(!document.execCommand('copy')){area.scrollIntoView();$('msg').textContent='Selecione o texto e copie.';return false}area.hidden=true}
+  const prior=button.textContent;button.textContent='Copiada ✓';button.disabled=true;setTimeout(()=>{button.textContent=prior;button.disabled=false},2200);return true
+}
+$('copiar').onclick=()=>copy($('caption').textContent,$('copiar'));
+$('copiarResposta').onclick=async()=>{
+  const option=document.querySelector('input:checked')?.value;
+  const note=$('nota').value.trim();
+  if(!option){$('msg').textContent='Escolha uma das opções acima.';return}
+  if(option==='3'&&!note){$('msg').textContent='Conte o que gostaria de ajustar.';$('nota').focus();return}
+  const answer=['','Aprovo o Reel de Natal (1min08).','Aprovo o relato de Natal (2min58).','Gostaria de ajustes na mensagem de Natal.'][option];
+  if(await copy(answer+(note?'\n'+note:''),$('copiarResposta')))$('msg').textContent='Resposta copiada. Agora é só colar no WhatsApp.';
+};
+</script></body></html>
