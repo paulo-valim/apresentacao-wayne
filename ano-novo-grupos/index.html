@@ -25,14 +25,14 @@ textarea{width:100%;border:1px solid #bbadae;border-radius:10px;padding:10px;bac
 <main>
 <section>
 <nav aria-label="Versão do vídeo"><button aria-pressed="true" data-file="com">Com legenda</button><button aria-pressed="false" data-file="sem">Sem legenda</button></nav>
-<video id="v" poster="capa.jpg" src="com-legenda.mp4" controls playsinline preload="metadata" aria-label="Mensagem de Ano Novo com legenda"></video>
-<a id="download" href="com-legenda.mp4" download="Ano-Novo-com-legenda.mp4">Baixar vídeo com legenda</a>
+<video id="v" poster="capa.jpg" src="com-legenda.mp4?v=2" controls playsinline preload="metadata" aria-label="Mensagem de Ano Novo com legenda"></video>
+<a id="download" href="com-legenda.mp4?v=2" download="Ano-Novo-com-legenda.mp4">Baixar vídeo com legenda</a>
 </section>
 <article>
-<div id="intro"><small>PARA OS GRUPOS · 2 MIN 07 S</small>
+<div id="intro"><small>PARA OS GRUPOS · 2 MIN 13 S</small>
 <h1>Mensagem de Ano Novo</h1>
 <p>Wayne, qual versão você prefere enviar aos grupos? Recomendamos a legendada para quem estiver com o celular sem som.</p>
-<p>Retiramos as referências às atividades da comunidade e mantivemos seu agradecimento final.</p></div>
+<p>Mantivemos sua reflexão sobre a coragem de olhar para dentro de si e o agradecimento final. Retiramos as referências às atividades da comunidade.</p></div>
 <form id="reply"><h2>Sua resposta</h2>
 <label><input type="radio" name="choice" value="com" required>Aprovo com legenda</label>
 <label><input type="radio" name="choice" value="sem">Aprovo sem legenda</label>
@@ -51,7 +51,7 @@ tabs.forEach(b=>b.onclick=()=>{
  let k=b.dataset.file;
  tabs.forEach(t=>t.setAttribute('aria-pressed',String(t===b)));
  v.pause();v.onloadedmetadata=()=>{v.currentTime=pos;if(playing)v.play().catch(()=>{});v.onloadedmetadata=null};
- v.src=k+'-legenda.mp4';v.setAttribute('aria-label','Mensagem de Ano Novo '+k+' legenda');v.load();
+ v.src=k+'-legenda.mp4?v=2';v.setAttribute('aria-label','Mensagem de Ano Novo '+k+' legenda');v.load();
  d.href=v.src;d.download='Ano-Novo-'+k+'-legenda.mp4';d.textContent='Baixar vídeo '+k+' legenda';
 });
 $('reply').onsubmit=async e=>{
