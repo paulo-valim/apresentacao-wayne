@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Mensagem de Ano Novo · Wayne Valim</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:970px;padding:24px 5vw 42px;color:#24264b;background:#faf6f2;font:16px/1.48 system-ui,sans-serif}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:8px}header{padding-bottom:14px;border-bottom:1px solid #e2d5ce}header span{font:23px Georgia}header span:before{content:'✦ ';color:#b15c4b}
+a{color:inherit;text-underline-offset:4px}header a,section a{font-size:14px}
+main{display:grid;grid-template-columns: minmax(290px,380px) 1fr;gap:5vw;margin:28px auto}h1,h2{font:normal 37px/1.08 Georgia;margin:0 0 14px;letter-spacing:-.7px}h2{font-size:27px}p{margin:10px 0 17px}
+nav{background:#eae3e1;border-radius:28px;padding:4px;margin-bottom:12px}
+button,input,label{cursor:pointer}button,textarea{font:inherit;color:inherit}button{background:#282952;color:white;border:0;border-radius:30px;font-weight:600;padding:13px 18px}
+nav button{flex:1;background:transparent;color:inherit;font-size:15px;padding:10px 2px}
+nav button[aria-pressed=true]{background:#282952;color:white}
+video{display:block;width:100%;aspect-ratio:480/754;max-height:68svh;object-fit:contain;background:#191a31;border-radius:15px;margin:0 auto 12px}
+section{text-align:center}article{padding-top:8px}small{display:block;color:#894f43;font-weight:650;letter-spacing:.1em;margin-bottom:10px;font-size:12px}
+form{margin-top:24px;padding-top:20px;border-top:1px solid #dececa}label{display:flex;gap:10px;align-items:center;padding:8px 0}input{width:20px;height:20px;accent-color:#282952;margin:0}
+textarea{width:100%;border:1px solid #bbadae;border-radius:10px;padding:10px;background:white;resize:vertical;margin:9px 0}
+#status{font-size:15px}#status:focus{outline:none}#copy{width:100%}#reply{scroll-margin:20px}
+@media(max-width:720px){body{max-width:490px;padding-top:16px}main{display:flex;flex-direction:column;gap:12px;margin:18px auto}article{display:contents}#intro{order:-1}h1{font-size:30px}small{margin-bottom:6px}p{margin:6px 0 8px}form{margin-top:10px}video{width:min(100%,40svh)}}
+</style>
+<header><span>Wayne Valim</span><a href="#reply">Responder ↓</a></header>
+<main>
+<section>
+<nav aria-label="Versão do vídeo"><button aria-pressed="true" data-file="com">Com legenda</button><button aria-pressed="false" data-file="sem">Sem legenda</button></nav>
+<video id="v" poster="capa.jpg" src="com-legenda.mp4" controls playsinline preload="metadata" aria-label="Mensagem de Ano Novo com legenda"></video>
+<a id="download" href="com-legenda.mp4" download="Ano-Novo-com-legenda.mp4">Baixar vídeo com legenda</a>
+</section>
+<article>
+<div id="intro"><small>PARA OS GRUPOS · 2 MIN 07 S</small>
+<h1>Mensagem de Ano Novo</h1>
+<p>Wayne, qual versão você prefere enviar aos grupos? Recomendamos a legendada para quem estiver com o celular sem som.</p>
+<p>Retiramos as referências às atividades da comunidade e mantivemos seu agradecimento final.</p></div>
+<form id="reply"><h2>Sua resposta</h2>
+<label><input type="radio" name="choice" value="com" required>Aprovo com legenda</label>
+<label><input type="radio" name="choice" value="sem">Aprovo sem legenda</label>
+<label><input type="radio" name="choice" value="ajuste">Quero pedir ajustes</label>
+<textarea id="note" rows="2" placeholder="O que gostaria de ajustar?" aria-label="Comentário"></textarea>
+<button id="copy">Copiar minha resposta</button>
+<p id="status" role="status">Depois de copiar, cole a resposta na conversa do WhatsApp.</p>
+<textarea hidden id="manual" readonly rows="4" aria-label="Resposta para copiar"></textarea>
+</form></article></main>
+<script>
+const $=s=>document.getElementById(s),v=$('v'),d=$('download'),tabs=[...document.querySelectorAll('nav button')];
+let pos=0,playing=false;
+tabs.forEach(b=>b.onclick=()=>{
+ if(b.getAttribute('aria-pressed')==='true')return;
+ if(v.readyState){pos=v.ended?0:v.currentTime;playing=!v.paused}
+ let k=b.dataset.file;
+ tabs.forEach(t=>t.setAttribute('aria-pressed',String(t===b)));
+ v.pause();v.onloadedmetadata=()=>{v.currentTime=pos;if(playing)v.play().catch(()=>{});v.onloadedmetadata=null};
+ v.src=k+'-legenda.mp4';v.setAttribute('aria-label','Mensagem de Ano Novo '+k+' legenda');v.load();
+ d.href=v.src;d.download='Ano-Novo-'+k+'-legenda.mp4';d.textContent='Baixar vídeo '+k+' legenda';
+});
+$('reply').onsubmit=async e=>{
+ e.preventDefault();let k=new FormData(e.target).get('choice'),n=$('note').value.trim(),m=$('manual'),s=$('status');m.hidden=true;
+ if(k==='ajuste'&&!n){s.textContent='Escreva o ajuste que deseja pedir.';$('note').focus();return}
+ let t=(k==='ajuste'?'Gostaria de ajustes na mensagem de Ano Novo para os grupos.':'Aprovo a mensagem de Ano Novo para os grupos '+k+' legenda.')+(n?'\n'+n:'');
+ try{await navigator.clipboard.writeText(t);s.textContent='Resposta copiada. Agora é só colar no WhatsApp.'}
+ catch{m.value=t;m.hidden=false;m.focus();m.select();s.textContent='Copie o texto abaixo e cole no WhatsApp.'}
+};
+</script></html>
